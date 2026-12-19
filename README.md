@@ -1,1 +1,1 @@
-# coding-project-template
+# Introduction to Containers w/ Docker, Kubernetes & OpenShift
