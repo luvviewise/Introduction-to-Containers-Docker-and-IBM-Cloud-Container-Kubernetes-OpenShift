@@ -20,7 +20,7 @@ spec:
         app: guestbook
     spec:
       containers:
-      - image: us.icr.io/<your SN Labs namespace>/guestbook:v1
+      - image: us.icr.io/sn-labs-vwise36/guestbook:v2
         imagePullPolicy: Always
         name: guestbook
         ports:
@@ -28,11 +28,9 @@ spec:
           name: http
         resources:
           limits:
-            cpu: 50m
-            memory: 128Mi
+            cpu: 5m
           requests:
-            cpu: 20m
-            memory: 64Mi
+            cpu: 2m
         env:
         - name: REDIS_MASTER_SERVICE_HOST
           value: "redis-master"
@@ -40,3 +38,6 @@ spec:
           value: "6379"
         - name: SPRING_PROFILES_ACTIVE
           value: "prod"
+      restartPolicy: Always
+
+
